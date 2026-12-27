@@ -1,0 +1,10 @@
+Fernando Narváez — Ensayos (código separado)
+
+Para abrir la página: deja index.html, estilo.css, script.js y la carpeta
+assets juntos en una misma carpeta, sin renombrarlos, y haz doble clic en
+index.html.
+
+Para editar: Bloc de notas o Visual Studio Code, guardas y refrescas con
+F5; si algo se rompe, Ctrl+Z.
+
+Guía rápida de edición (líneas del código separado): el título de la pestaña está en index.html línea 10; estilo.css se carga en la línea 14; la portada se busca en la línea 63 como assets/portada.webp, por eso la carpeta assets debe quedar junto a los archivos; script.js se carga en la línea 308. En estilo.css: fondo línea 3 (--fondo: #f6f6f3), rojo principal línea 8 (--rojo: #a51f1f) y tamaño de letra línea 14 (--tamano: 1.1875rem). Para editar, abre los archivos con el Bloc de notas o Visual Studio Code, guarda y refresca con F5; si algo se rompe, deshaz con Ctrl+Z.

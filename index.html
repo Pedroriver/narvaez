@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Ensayos de Fernando Narváez sobre familia, feminismo, fascismo, antiintelectualismo y otros temas desde una perspectiva marxista.">
+  <meta name="theme-color" content="#f6f6f3">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:,">
+  <title>Fernando Narváez — Ensayos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="progreso" aria-hidden="true"><div class="progreso-barra" id="barraProgreso"></div></div>
+
+<header class="barra" id="barraSuperior">
+  <details class="temas" id="menuTemas">
+    <summary>☰ Temas</summary>
+    <nav class="temas-panel" aria-label="Temas de la página">
+      <a href="#indice">Índice</a>
+      <a href="#inicio">Inicio</a>
+      <a href="#familia-crisis">Familia en crisis</a>
+      <a href="#feminismo">Feminismo</a>
+      <a href="#fascismo">Fascismo</a>
+      <a href="#antiintelectualismo">Antiintelectualismo</a>
+      <a href="#incel">Incel</a>
+      <a href="#quimica">Química</a>
+      <a href="#therian">Therian</a>
+      <a href="#sesgos">Sesgos</a>
+      <a href="#homofobia">Homofobia</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#ajedrez">Ajedrez</a>
+      <a href="#clasismo">Clasismo</a>
+      <a href="#roles-de-genero">Roles de genero</a>
+      <a href="#personalidad">Personalidad</a>
+      <a href="#robos-inventados">Robos inventados</a>
+      <a href="#beneficios-de-leer">Beneficios de leer</a>
+    </nav>
+  </details>
+
+  <form class="buscador" id="formBuscar" role="search">
+    <label class="sr-only" for="campoBuscar">Buscar una palabra en los ensayos</label>
+    <input id="campoBuscar" type="search" placeholder="Buscar palabra…" autocomplete="off">
+    <button type="submit">Buscar</button>
+    <span class="conteo" id="conteo" aria-live="polite"></span>
+    <button type="button" id="anterior" class="icono" title="Resultado anterior" aria-label="Resultado anterior" hidden>‹</button>
+    <button type="button" id="siguiente" class="icono" title="Resultado siguiente" aria-label="Resultado siguiente" hidden>›</button>
+    <button type="button" id="limpiar" class="icono" title="Limpiar búsqueda" aria-label="Limpiar búsqueda" hidden>✕</button>
+  </form>
+
+  <div class="controles">
+    <button type="button" id="letraMenos" title="Letra más pequeña" aria-label="Letra más pequeña">A−</button>
+    <button type="button" id="letraMas" title="Letra más grande" aria-label="Letra más grande">A+</button>
+    <button type="button" id="modoOscuro" title="Modo oscuro o claro" aria-label="Cambiar modo oscuro o claro">☾</button>
+  </div>
+</header>
+
+<main class="pagina">
+  <section class="portada">
+    <img src="assets/portada.webp" alt="Ilustración en grabado: un cuaderno abierto con una pluma sobre un escritorio, libros, lentes y un caballo de ajedrez, con una ciudad de fábricas y edificios bajo un gran sol rojo al fondo">
+    <p class="autor">Ensayos</p>
+    <h1>Fernando Narváez</h1>
+    <p class="subtitulo">Ensayos y notas sobre familia, feminismo, fascismo, antiintelectualismo y otros temas, escritos desde una perspectiva marxista.</p>
+  </section>
+
+  <article id="contenido">
+    <!-- ===== INICIO ===== -->
+    <section id="inicio" class="seccion escrito">
+      <h2><span class="num">✦</span> Inicio</h2>
+      <article>
+        <p>Bienvenido. Aquí reúno ensayos y notas sobre familia, feminismo, fascismo, antiintelectualismo y otros temas, escritos desde una perspectiva marxista. Usa el menú superior para navegar entre secciones o desplázate hacia abajo.</p>
+        <p class="pendiente">(Este texto es un ejemplo. Puedes editarlo o borrarlo.)</p>
+      </article>
+    </section>
+
+    <!-- ===== ÍNDICE ===== -->
+    <section id="indice" class="seccion">
+      <h2><span class="num">☰</span> Índice</h2>
+      <ol class="indice">
+        <li><a href="#inicio"><span class="n">✦</span> Inicio</a></li>
+        <li><a href="#familia-crisis"><span class="n">1</span> Familia en crisis</a></li>
+        <li><a href="#feminismo"><span class="n">2</span> Feminismo</a></li>
+        <li><a href="#fascismo"><span class="n">3</span> Fascismo</a></li>
+        <li><a href="#antiintelectualismo"><span class="n">4</span> Antiintelectualismo</a></li>
+        <li><a href="#incel"><span class="n">5</span> Incel</a></li>
+        <li><a href="#quimica"><span class="n">6</span> Química</a></li>
+        <li><a href="#therian"><span class="n">7</span> Therian</a></li>
+        <li><a href="#sesgos"><span class="n">8</span> Sesgos</a></li>
+        <li><a href="#homofobia"><span class="n">9</span> Homofobia</a></li>
+        <li><a href="#experiencia"><span class="n">10</span> Experiencia</a></li>
+        <li><a href="#ajedrez"><span class="n">11</span> Ajedrez</a></li>
+        <li><a href="#clasismo"><span class="n">12</span> Clasismo</a></li>
+        <li><a href="#roles-de-genero"><span class="n">13</span> Roles de genero</a></li>
+        <li><a href="#personalidad"><span class="n">14</span> Personalidad</a></li>
+        <li><a href="#robos-inventados"><span class="n">15</span> Robos inventados</a></li>
+        <li><a href="#beneficios-de-leer"><span class="n">16</span> Beneficios de leer</a></li>
+      </ol>
+    </section>
+
+    <!-- ===== FAMILIA EN CRISIS ===== -->
+    <section id="familia-crisis" class="seccion escrito">
+      <h2><span class="num">1</span> Familia en crisis</h2>
+      <article>
+        <p>Suponer que la familia patriarcal entra en crisis gracias al feminismo me parece una tesis atractiva, pero demasiado optimista para ser cierta; es como echarse flores y colgarse medallitas autocomplacientes por una conquista que habría ocurrido con o sin ti. Me parece mucho más realista y razonable suponer que la familia entra en crisis en este momento por la intensificación de las contradicciones del capitalismo que &quot;obligan&quot; a la burguesía (en la medida en que no sabe hacer otra cosa más que operar de acuerdo a las necesidades del capital) a combatir la caída de la tasa de ganancia colocando el salario por debajo del mínimo necesario para la reproducción de la unidad familiar en su forma tradicional donde el hombre se dedica a la producción y la mujer a la reproducción de la fuerza de trabajo. En otras palabras, la burguesía ya ni siquiera es capaz de pagar suficiente para que la familia patriarcal siga operando como unidad de reproducción material e ideológica de la sociedad de clases.</p>
+        <p>No se trata de que los hombres &quot;no quieran renunciar a sus privilegios&quot;. ¿Puede identificarse ahí la influencia del idealismo burgués que explica las cosas por la voluntad de las personas? De la misma manera en que el patriarcado no desaparece por el acto voluntario de &quot;descentralizar a los hombres de tu vida&quot;, tampoco desaparece por una renuncia voluntaria por parte de los hombres a los privilegios asociados a la posición dominante en el sistema de diferenciación sexogenérico. De poco sirve renunciar voluntariamente a lo que el modo de producción exige. De hecho, si por arte de magia, todos los hombres renunciaran al privilegio masculino de la noche a la mañana, la contradicción entre trabajo productivo y reproductivo simplemente se reorganizaría bajo el siguiente sistema de diferenciación disponible después del sexogenérico, muy probablemente la raza, como ya ocurre en los países imperialistas donde los trabajos de cuidado y reproducción se asignan a los inmigrantes racializados del sur global.</p>
+        <p>Por ahora, esos cuerpos racializados son principalmente de mujeres, pero no necesitan serlo y si lo obligas, me parece que el capital podría, en teoría, adaptarse a ese nuevo sistema, pero tendría que haber una razón para ello. La normalización del racismo durante el actual proceso de fascistización facilitaría esa transición. En ese caso, los trabajos invisibilizados de reproducción (que engendran una posición de subordinación en la escala social) serían responsabilidad no ya de las mujeres, sino de los pobres racializados de los países dependientes. En todo caso, estaríamos ante una contradicción interna del capitalismo. Por un lado, tenemos la tendencia a organizar la contradicción entre trabajo productivo y reproductivo a partir del sistema de diferenciación que siempre le ha funcionado, el que tiene más a la mano y sobre el que se construye el patriarcado: el sexogenérico. Por otro lado, tenemos la tendencia a combatir la caída de la tasa de ganancia bajando el salario por debajo de lo que requiere la familia patriarcal para seguir cumpliendo su función como unidad de reproducción de la sociedad de clases. En torno a esa contradicción se dan los tirones superestructurales sobre la forma específica de la familia como unidad de reproducción.</p>
+        <p>Desde una perspectiva marxista, la única manera de superar la contradicción entre trabajo productivo y reproductivo es superar el modo de producción que la requiere a través de una revolución socialista, no a través de la reconfiguración de los sistemas de diferenciación secundarios que la organizan. Si esto es verdad, la crisis o desestabilización de la familia patriarcal no sería tanto (ni principal ni exclusivamente) un &quot;logro&quot; del feminismo, sino un síntoma de la crisis capitalista. De hecho, lo que se entendía al principio como causa se revela en este análisis como consecuencia. La familia patriarcal ya entra en crisis por el desarrollo normal del capitalismo que se vuelve incapaz de reproducir la existencia material de la sociedad bajo las formas ya conocidas (lo que llamamos &quot;tradicionales&quot;) y precisamente porque esa crisis ya existe, el patriarcado capitalista le concede esa &quot;conquista&quot; al feminismo; tolera una desestabilización de la familia que de todas maneras era ya inevitable.</p>
+        <p>El capital le permite al feminismo (como movimiento que administra la resistencia de uno de sus grupos oprimidos y la dirige hacia formas inofensivas para la sociedad de clases) reclamar una victoria sobre una batalla que ya había perdido; te deja comerte las migajas que ya se le habían caído del plato o te cede el espacio que puede cederte y de este modo, transforma una derrota en una concesión que deberías agradecerle y que te motiva a insistir por la vía reformista que &quot;está dando resultado&quot;. La burguesía te dice: &quot;sigue concentrándote en una contradicción secundaria, ya ves que sí te está funcionando&quot; y la conciencia de los grupos oprimidos, desesperada por una conquista real, está más que feliz de colgarse la medallita.</p>
+        <p>Por supuesto, la comprensión correcta de la relación causa-consecuencia en este caso requiere un análisis del problema de la relación entre objetividad y subjetividad desde el marxismo. Desde esa perspectiva, el feminismo no es la &quot;causa&quot; de la desestabilización de la familia, pero sí es una consecuencia superestructural que a su vez, se convierte en causa, porque sujeto y objeto, base y superestructura, están en una relación dialéctica, una relación de mutua determinación desigual que es más fuerte en una dirección que en otra. Lo subjetivo existe porque existe lo objetivo y lo subjetivo tiene una influencia limitada por lo objetivo, hace lo que tiene que hacer y en muchos casos, únicamente lo que puede hacer. Pero eso es algo muy distinto a simplemente celebrar que el feminismo desestabilizó a la familia patriarcal. La relación está ahí, pero no es tan sencilla ni unidireccional como te gustaría. Hay de conquistas a conquistas y hay que tener cuidado con simplemente creer lo que queremos creer. La historia también sabe decirte únicamente lo que quieres escuchar.</p>
+        <p>En todo caso, desde el marxismo, sabemos que la familia es una simple unidad de organización arbitraria y cambiante subordinada a las necesidades de cada modo de producción. Como el Estado, se transformará o desaparecerá cuando deje de ser necesaria para el funcionamiento del modo de producción. Esto difícilmente puede comprenderse si las masas están pensando más bien en términos de &quot;¿familia bien o familia mal?&quot;. La familia es una unidad de organización y reproducción. Está ahí porque hace algo y toma la forma que necesita tomar para la reproducción de lo que ya existe. Admite la acción y modificación consciente de todo lo superestructural. Pero no más.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== FEMINISMO ===== -->
+    <section id="feminismo" class="seccion escrito">
+      <h2><span class="num">2</span> Feminismo</h2>
+      <article>
+        <p>Las cosas que las mujeres están diciendo de los hombres y las cosas que los hombres están diciendo de las mujeres son el tipo de cosas que me gustaría ver al proletariado decir de la burguesía y no creo que sea coincidencia que una cosa parezca sustituir a la otra. A medida que el capitalismo agudiza sus contradicciones, los roles de género tradicionales se vuelven insostenibles, no porque la gente se dé cuenta de que son una limitación arbitraria sobre la identidad diseñada para perpetuar un sistema de dominación como el patriarcado, sino porque sencillamente ya no existen las condiciones materiales capaces de engendrar el tipo de persona que puede responder a las exigencias de su modelo ideal y conservador de identidad sexogenérica.</p>
+        <p>Si uno se anima a seguir esta interpretación, los roles de género tradicionales estarían amenazados no por influencia de un progresismo que sólo existe en nuestras cabezas, sino por el desarrollo natural de las contradicciones del mismo modo de producción. En otras palabras, el mismo capitalismo se habría encargado de hacer que resulte prácticamente imposible que hombres y mujeres cumplan con las exigencias de ser un hombre o una mujer tradicional. Las tendencias progresistas como el feminismo o el movimiento lgbtq+ son apenas justificaciones a posteriori de ese proceso, momentos en que la conciencia espontánea justifica algo que ya está ocurriendo y que era inevitable según sus propias reglas. No provocamos el cambio, simplemente racionalizamos procesos superestructurales que responden al desarrollo del mismo modo de producción.</p>
+        <p>Los sectores que hoy están defendiendo los roles de género característicos del patriarcado no estarían reaccionando ante su supuesta desestabilización progresista, sino simplemente a la desintegración de los códigos de diferenciación sexogenéricos que resultan del mismo desarrollo natural del capitalismo (lo cual coincide con nuestro concepto de neoliberalismo progresista). Sería irónico que hubiera algo de verdad en su paranoia reaccionaria, pero no como ellos creen. Es decir, sí, la familia tradicional está bajo ataque, pero es el mismo capitalismo el que te la está destruyendo. Ni el progresismo, ni el feminismo, ni su temido e inexistente marxismo cultural tuvieron nada que ver; no fuimos nosotros, sino el mismo capitalismo que tanto defienden el que está barriendo con sus preciosos roles de género tradicionales.</p>
+        <p>Si juntas la contradicción entre trabajo productivo y reproductivo (característica del capitalismo) con la tendencia de los salarios a caer por debajo del nivel mínimo necesario para mantener a una familia (también característica del capitalismo) lo que obtienes es una sociedad en la que cada vez son menos las mujeres que pueden ser simplemente &quot;amas de casa&quot; sin necesidad de trabajar y cada vez son menos los hombres que pueden cumplir el papel de &quot;padre de familia&quot;. La familia es la unidad de reproducción material e ideológica de la sociedad de clases, pero es perfectamente posible que el capitalismo haya agudizado sus contradicciones hasta el punto en que incluso esa unidad es insostenible. Para ponerlo en términos sencillos, la miseria en la que el capitalismo te ha sumergido es tanta que ya ni siquiera puede producir las identidades tradicionales que necesita para sobrevivir.</p>
+        <p>El patriarcado sostiene el capitalismo, pero el capitalismo ya ni siquiera puede sostener al patriarcado. Ante esta crisis del sistema, obviamente se desarrolla una tendencia reaccionaria que busca proteger y recuperar esos roles de género tradicionales y cuando no culpan al progresismo (como conviene a la burguesía), se convence a hombres y mujeres de culparse uno al otro (lo que curiosamente, también le conviene a la burguesía). ¿Y no es eso lo que estamos viendo? Los hombres culpan a las mujeres por no ser &quot;amas de casa tradicionales&quot; y &quot;buenas madres&quot;, mientras que las mujeres culpan a los hombres por no poder proveer, por no ser &quot;adultos funcionales&quot;. En vez de cuestionar la función de esos roles de género para la supervivencia del patriarcado capitalista, las personas se empiezan a reclamar entre sí por no estar a su altura.</p>
+        <p>Ciertamente, sería tentador reclamar la responsabilidad por esa neurosis reaccionaria y decir que el feminismo ha tenido tantos avances que hasta ha logrado amenazar a la familia tradicional. Mira nada más, resulta que los progresistas tuvimos tanto éxito que hasta pusimos en crisis los roles de género tradicionales, ¿no? Sospecho que la verdad es más amarga. Por lo demás, esta interpretación coincide con la revisión a la teoría tradicional del proceso de fascistización dentro del marxismo: no es necesariamente un momento defensivo de la burguesía ante una revolución inminente, sino que también puede ser un momento ofensivo ante un proletariado debilitado.</p>
+        <p>Ciertamente, la defensa de los roles de género tradicionales es parte del proceso de fascistización, pero ese proceso se está activando no porque el capitalismo tenga ninguna necesidad de defenderse de una revolución inexistente, sino simplemente porque está reconfigurándose a sí mismo. El fascismo destruye la capacidad de organización del proletariado, pero es también una reestructuración rápida y violenta que garantiza la supervivencia de la sociedad de clases, una operación que el capitalismo hace sobre su propio cuerpo. Si esto es cierto, el proletariado ya ha sido derrotado y lo que estamos viendo, tanto en esta tendencia reaccionaria en torno a los roles de género como en otros síntomas del proceso de fascistización, ya sólo es a la burguesía peleándose con las consecuencias de su mismo sistema. Es verdad que nuestro enemigo de clase sigue tirando golpes, pero eso no quiere decir que estemos de pie.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== FASCISMO ===== -->
+    <section id="fascismo" class="seccion escrito">
+      <h2><span class="num">3</span> Fascismo</h2>
+      <article>
+        <p>La banda que no entiende cuál es la relación entre antiintelectualismo y proceso de fascistización es la misma que no entiende la relación entre fascismo y pensamiento mágico. Por más que uno les explica la manera en que el capitalismo se beneficia de la producción de sujetos ignorantes e irracionales, ellos siguen atorados en la defensa del irracionalismo y la ignorancia como rebelión relativista de los sujetos marginados contra esos dos grandes fantasmas: el academicismo y la tiranía de la racionalidad occidental. Yo hablo desde el marxismo-leninismo, donde la teoría es cristalización de la conciencia de una clase y donde el proletariado tiene derecho a lo mejor de la producción cultural; ellos hablan desde el sentido común de la posmodernidad, desde lo que Kohan llama las metafísicas post, donde lo único que necesita el sujeto en resistencia es su experiencia, su intuición y su identidad. Su problema no es que yo sea mamón, sino que no son capaces de identificar las suposiciones ideológicas de su propio discurso y su lugar en la lucha de clases. No las identifican como suposiciones ideológicas, sino como la verdad. El fascismo les va a pasar por encima mientras siguen de necios atorados en el antiintelectualismo porque alguien les dijo alguna vez en un tiktok que leer era privilegio o un performance clasista imperdonable. Esa es la gente a la que el da comezón lo que escribo. Avanzaríamos mucho simplemente con que entendieran la lógica de su propia reacción o por lo menos el marco en el que se inserta su propio razonamiento. No llegaron a esas ideas de la nada. Hubo todo un proceso histórico que las puso ahí, un proyecto de desarme ideológico del proletariado. Pero si prefieren pensar que simplemente defiendo la lectura por mamón, ¿quién soy yo para sacarlos del error?</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== ANTIINTELECTUALISMO ===== -->
+    <section id="antiintelectualismo" class="seccion escrito">
+      <h2><span class="num">4</span> Antiintelectualismo</h2>
+      <article>
+        <p>En última instancia, no te puedes politizar en serio escuchando rock o reguetón (o trova cubana). Ese es el problema de los trashers, o de los fans de Bad Bunny, por ejemplo: creen que es más que suficiente con los balbuceos politicoides de sus ídolos pop. Los resultados son patentes: dichos endebles principios políticos les hacen entrar en confusiones con suma facilidad, y los vuelve inútiles para cualquier práctica realmente transformadora, terminando muy a menudo, sin que se den cuenta, en el extremo derecho del espectro.</p>
+        <p>Por otra parte, tampoco podemos esperar que la música que nos gusta coincida punto por punto con la teoría y la práctica política con la que simpatizamos. En cualquier producto cultural siempre vamos a encontrar contradicciones, de todo tipo. No podemos esperar que nuestros cantantes o bandas preferidas tengan la claridad de Marx o Lenin.</p>
+        <p>Si quieres politizarte en serio, lee teoría seria, y analiza en serio la realidad concreta con ella. Y sobre todo, comprométete en una práctica política real, lo más alejada de las tendencias de la cultura del espectáculo, que en general no son otras que las tendencias del capitalismo.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== INCEL ===== -->
+    <section id="incel" class="seccion escrito">
+      <h2><span class="num">5</span> Incel</h2>
+      <article>
+        <p>Para una persona que tiene hábitos de pensamiento idealistas, cada infidelidad es un fracaso del individuo ante un conjunto de valores eternos e incuestionables. Es la persona la que tiene la culpa de &quot;no estar a la altura de...&quot; y debe ser castigada o disciplinada a través de la censura de su sociedad. En cambio, para una persona que piensa desde el materialismo, cada infidelidad es un síntoma de que un determinado sistema de organización de las relaciones sexoafectivas ha dejado de cumplir su función y ya no basta para satisfacer las necesidades de las personas.</p>
+        <p>La transgresión revela la insuficiencia de la ley, no de la persona que actúa en contra de ella. Por eso la infidelidad como problema parece agrupar a la gente en un campo reaccionario y en un campo progresista. Las conclusiones a las que llegues ante el problema de la infidelidad serán las mismas a las que llegues ante el problema del crimen, de la democracia burguesa o de la violencia revolucionaria. Compara la manera en que una persona se expresa sobre la infidelidad con la manera en que se expresa sobre el crimen y verás que en ambos casos sigue exactamente la misma lógica. La manera en que razona sobre el primer problema será la misma manera en que razona sobre el segundo. La transgresión es o no es responsabilidad individual, debe o no debe ser castigada, y cada respuesta requiere una concepción específica de la relación entre libertad y determinación externa. La persona piensa o no piensa con las ideas de &quot;libertad&quot; y &quot;responsabilidad&quot; que le enseñó la burguesía y que justifican el orden de la sociedad de clases. Visto así, la eterna obsesión de la gente con los problemas del corazón y la constante batalla de opiniones contradictorias no es casualidad. La propaganda más efectiva no te vende una opinión particular sobre un asunto particular, sino que legitima ciertos hábitos de pensamiento que corresponden a los intereses de una u otra clase. La gente cree que está discutiendo el problema de la infidelidad; en realidad, está discutiendo otra cosa.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== QUÍMICA ===== -->
+    <section id="quimica" class="seccion escrito">
+      <h2><span class="num">6</span> Química</h2>
+      <article>
+        <p>Nunca me gustó la química, no sé por qué. Me gustaría que me gustara, pero me inquieta la idea de que la vida no sea más que materia que tiende naturalmente hacia formas cada vez más complejas de organización que le permitan absorber más materia de la manera más eficiente posible. No es la falta de sentido lo que me inquieta (no hay en mí ninguna nostalgia metafísica) sino esa especie de hambre ciega que parece no conocer límites. Todo elemento tiene un hambre enfemiza de ser lo que es y si puede organizarse en una unidad mayor, lo hace sin pensar. En Freud, el Eros tiene esta naturaleza positiva y reconfortante, pero me pregunto si no debería haberlo representado más bien como una fuerza terrible e irracional. El instinto de muerte sería el antídoto que equilibra la balanza. Soy un grupo de moléculas que luchan desesperadamente por seguir unidas, tan desesperadamente que hasta me dan una conciencia para que pueda servir mejor a su propósito. ¿En qué me distingo de un cáncer inteligente? No sé cómo más llamar a eso que me aterra: el hambre de la materia, el universo como Gran Devorador.</p>
+        <p>Me pregunto si otras personas lo encuentran tan inquietante. Sé que ahí está la semilla de una buena novela de zombis o de un colapso nervioso, lo que pase primero. Leo lo que acabo de escribir y me pregunto qué tipo de persona tiene estas ideas, porque ese sería mi público. A mí me parece un tren de pensamiento razonable, ¿pero no es eso en sí mismo una señal de alarma?</p>
+        <p>Si leyera la misma idea en cualquier otra persona, la imaginaría en una habitación con las paredes llenas de recortes de periódico y citas de Blake. Pero en general, soy un tipo bastante equilibrado, aburrido incluso. Creo que en el fondo, todos tienen este tipo de ideas. Todos saben que hay por ahí algo a lo que temen asomarse, una idea, una palabra... Ya saben lo que dicen de asomarse al abismo, etc. Quizá hay una razón por la que nunca me gustó la química. Era mi superyo, poniendo enormes letreros de &quot;Prohibido el paso&quot; o &quot;Entre bajo su propio riesgo&quot;. Quizá la escritura es como aventar una piedra a un pozo o, si prefieren, picar un cadáver con un palo. Nueve de cada diez veces, el cadáver no se va a poner de pie. ¿Y cuando sí? Bueno, ahí aparece la literatura. Es cuestión de paciencia.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== THERIAN ===== -->
+    <section id="therian" class="seccion escrito">
+      <h2><span class="num">7</span> Therian</h2>
+      <article>
+        <p>No hay misterio: el therian le permite a la gente deslegitimar la construcción de la identidad a través de la autopercepción en un caso límite fácilmente ridiculizable sin tener que hacerse responsables por las consecuencias de sus opiniones. Es una manera de normalizar la transfobia sin presentarla como transfobia. La burla reaccionaria de siempre se presenta a manera de profecía: &quot;¿Ves? Te dije que eso iba a pasar y pasó. Si permitimos que la gente se identifique como X, al rato se va a identificar como Y. Dado que eso ya está pasando, la conclusión lógica es que toda autopercepción debería ser prohibida, toda autopercepción es igual de ridícula&quot;.</p>
+        <p>La figura del therian reformula el viejo chiste imbécil de derecha sobre identificarse como un helicóptero de ataque, pero convertido en fenómeno viral que opera en un nivel más allá de la crítica. Podría ser una persona de cada dos, cien o mil millones, da igual, se le va a discutir como si fuera un fenómeno mucho más frecuente de lo que realmente es. Te das cuenta de que se trata de propaganda calculada precisamente por esta sobrerrepresentación en el imaginario de las masas con relación a la frecuencia real del fenómeno: te convencen de hablar mucho de lo que casi no ocurre para no hablar nunca de lo que ocurre siempre.</p>
+        <p>Es una manera de ganar el debate sin tener que desarrollar ningún argumento, algo en lo que la extrema derecha se está volviendo experta. El humor y la burla facilona en torno al therian hacen que la transfobia penetre en la conciencia de las masas por analogía, sin pasar por el campo de batalla del debate racional, sin hacerse responsables de su odio, sin exponerse a que les tiremos los dientes.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== SESGOS ===== -->
+    <section id="sesgos" class="seccion escrito">
+      <h2><span class="num">8</span> Sesgos</h2>
+      <article>
+        <p>Escribo mucho sobre cualquier tema porque me tomo la perra vida en serio. Si me voy a comprometer con una opinión, si voy a tener el valor de llevarle la contraria a la mayoría, si voy a actuar sobre el mundo, ¿no debería haber una larga reflexión detrás que justifique mi atrevimiento? ¿Preferirían que pendejeara a la gente así, sin más? No entiendo de dónde surge la molestia cuando pienso las cosas desde todos los ángulos posibles, hasta el límite de mis capacidades. ¿No es esa la única manera responsable de habitar el mundo? No entiendo cómo pueden actuar sobre la realidad sin estar razonablemente convencidos de lo que están haciendo, ¿y cómo vamos a estar convencidos si no pensamos y repensamos hasta estar satisfechos? Incluso así, eventualmente, toda acción es un salto al vacío. Pero es un salto que das cuando has seguido tu propio razonamiento hasta sus límites, no antes. Lo que a mí me preocupa es que la gente considere que es normal actuar con menos análisis detrás, que tome decisiones a la ligera.</p>
+        <p>A menudo, la gente me acusa de tener sesgos para no tener que pensar seriamente en lo que digo ni en por qué difiere tanto de sus propias opiniones. Sin embargo, creo que hay una enorme diferencia entre un sesgo y la claridad ideológica. Un sesgo es una ceguera en la interpetación, un punto ciego en tu sistema de pensamiento del que no eres consciente. Precisamente, la reflexión intenta eliminar los sesgos en la medida de lo posible. Me extraña que me digan con la mano en la cintura que tengo sesgos. Un sesgo es lo que tiene alguien sin formación teórica, alguien que no ha analizado por qué hace lo que hace y piensa y actúa movido por sus impulsos subconscientes, por sus traumas no confesados, por los puntos ciegos no analizados en el marco de pensamiento con que da sentido a la realidad; un sesgo es lo que tiene quien jamás permite que su pensamiento gire sobre sí mismo y se tome a sí mismo por objeto.</p>
+        <p>Pero si algo distingue a mis razonamientos es que a cada paso, te puedo explicar por qué he decidido interpretar las cosas de esa manera y no de otra. Es una decisión consciente a la luz de la reflexión y la teoría, y si mis argumentos se extienden, es precisamente porque no doy nada por sentado, sino que lo explico, intento darme a entender para que no pienses que he llegado a mis conclusiones a la ligera. Entonces, ¿cuál de las dos? O escribo mucho o estoy lleno de sesgos. No se pueden las dos cosas.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== HOMOFOBIA ===== -->
+    <section id="homofobia" class="seccion escrito">
+      <h2><span class="num">9</span> Homofobia</h2>
+      <article>
+        <p>Insistir en que la homofobia surge de la homosexualidad reprimida no le hace justicia a la función real de la homofobia como protección reaccionaria del sistema de diferenciación sexogenérico al servicio de la sociedad de clases. Intentar hacer enojar al otro aceptando su prejuicio y redirigiéndolo contra él ataca al individuo, quizá lo haga sentir incómodo, pero perpetúa las suposiciones ideológicas que ese mismo individuo defendía. Lo que estás diciendo es &quot;sí, es malo y vergonzoso ser homosexual, pero el homosexual es usted, por eso le arde tanto jajajaja&quot;, lo cual deja intacta la cuestión y reproduce el prejuicio.</p>
+        <p>La gente no es simplemente homofóbica porque reprima su propio deseo. Eso puede ser verdad en algunos casos, pues la identidad reaccionaria se forma para ajustarse a las posiciones válidas del sistema sexogenérico dominante, por lo que hay un rencor contra quien sí tiene el valor de vivir la identidad que se ha tenido que reprimir para obtener la aprobación de la sociedad y ser un sujeto &quot;válido&quot;. En estos casos, el individuo reaccionario necesita pensar que la transgresión del sistema era imposible, que la represión de su propio deseo no sólo era inevitable, sino moralmente admirable. Sin embargo, el rencor por la represión del propio deseo no agota el fenómeno de la homofobia, sino que sólo es una de sus formas posibles, un caso particular de un fenómeno cuya causa se encuentra en otro lado: en la relación entre el sistema sexogenérico y el modo de producción.</p>
+        <p>La homofobia puede presentarse, y de hecho, se presenta de manera mucho más frecuente, como represión del deseo del otro en tanto representa precisamente una transgresión del sistema sexogenérico heteronormativo que sirve a la sociedad de clases. No necesita haber aquí ninguna represión del deseo propio; puede haberla, pero no es necesaria. La homofobia surge como una represión del deseo en general, un determinar de antemano sus formas válidas, y evidentemente, la transgresión que no se castiga deslegitima el sistema de diferenciación sexogenérico cuyas reglas se han aceptado como parte del sentido común de la sociedad de clases. Así pues, la represión del deseo propio no es la causa, sino la consecuencia; puede o no presentarse porque no es lo fundamental.</p>
+        <p>La verdadera causa de la homofobia, lo esencial del fenómeno, es la defensa del sistema de diferenciación sexogenérico que convierte a la familia en la unidad de reproducción material e ideológica de la sociedad de clases (tanto en el capitalismo como en los modos de producción anteriores). La homofobia es el prejuicio ideológico que surge para proteger el orden de la base económica. La comunidad LGBTQ+ sufre un prejuicio y una violencia que existen porque tienen que existir para garantizar el orden de la sociedad de clases. Por lo tanto, sus intereses coinciden con los de un proletariado cuya liberación requiere la superación del modo de producción que necesita esos sistemas de diferenciación secundarios.</p>
+        <p>Esta cuestión no suele discutirse en estos términos porque las personas se distraen con un fenómeno contingente: la supervivencia histórica de la homofobia al interior de los socialismos realmente existentes. Sin embargo, eso es olvidar la naturaleza superestructural de la homofobia (error en el que también se cae al discutir el tema del patriarcado o el machismo). Por otro lado, la comunidad LGBTQ+ también desconfía de la perspectiva marxista sobre su opresión porque creen que la política identitaria posmoderna que los condena al reformismo es el único marco teórico válido que explica su experiencia, el único camino por el que pueden alcanzar sus objetivos. No lo es. Nuestros intereses son los mismos: la superación de la sociedad de clases y el fin de todos los sistemas de opresión. La diferencia es que allá te ofrecen reformismo y aquí te ofrecemos revolución. Allá, tu opresión es una causa aislada que se explica con las herramientas de una tradición idealista. Aquí, tu opresión ocupa un lugar claro dentro del sistema como totalidad y se explica con las herramientas del materialismo dialéctico. De un lado, tu identidad es una curiosidad inofensiva que se tolera para demostrar que la democracia burguesa conduce inevitablemente al mejor de los mundos posibles. Aquí eres un camarada, como cualquier otro, y peleamos por lo mismo.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== EXPERIENCIA ===== -->
+    <section id="experiencia" class="seccion escrito">
+      <h2><span class="num">10</span> Experiencia</h2>
+      <article>
+        <p>Otro gran mito de la posmodernidad es el tan vociferado «lugar de enunciación», que se refiere a que sólo el sujeto de la experiencia puede opinar sobre dicha situación, ya que él es el único que sabe en carne propia la condición en que se encuentra.</p>
+        <p>Nuevamente una consigna noble que pudo haber sido reivindicada en un momento histórico en que los intelectuales de cubículo ignoraban a los sujetos de a pie a la hora de redactar sus papers académicos, lo cual es importante de puntualizar. Y aclaro de una vez para evitar discusiones infértiles: efectivamente la experiencia misma puede generar conocimiento empírico, eso es un hecho y no está a discusión.</p>
+        <p>El punto de mi postura más bien va encaminado a la manera en que la narrativa posmoderna convirtió una denuncia al elitismo en un arma de desartoculación teórica, es decir, lo que en un primer momento pudo haber sido una postura radical contra las narrativas maniqueas, el sentido común posmoderno lo terminó convirtiendo en una fragmentación identitaria. El ejemplo contemporáneo más común se da en el contexto de manifestaciones al rededor del mundo en contra de las acciones genocidas del sionismo en Palestina, hay quienes opinan que sólo los palestinos deben hablar de lo que pasa, porque cualquiera que no sea palestino se está apropiando de una lucha que no es suya porque no la sufre directamente. Y sin darse cuenta le hacen el juego a la reacción, porque si sólo desde el lugar de enunciación es correcto denunciar el genocidio, bajo está lógica, lo correcto sería no darle cobertura a los hechos atroces y callar para no «apropiarse» de la causa.</p>
+        <p>Dicha afirmación es tan absurda como decir que sólo el proletariado que sufre la explotación puede hablar de las consecuencias del sistema capitalista en los obreros. En ese caso los aportes teóricos de Engels que pertenecía a la burguesía, quedan automáticamente anulados aunque sean correctos, asimismo los de Lenin, que fue criado como parte de la pequeña burguesía, aunque haya liderado la mayor revolución del siglo XX.</p>
+        <p>Es aquí donde entra la visión gramsciana de los intelectuales, concretamente los intelectuales orgánicos del proletariado. Que si bien mantienen una estrecha relación con las bases proletarias dentro de una praxis revolucionaria, su trabajo fundamental es precisamente ser intelectuales, lo que significa dar claridad teórica para trazar planes de acción desde una noción de totalidad, a partir de las relaciones sociales dentro del sistema de producción (lo opuesto a la fragmentación identitaria).</p>
+        <p>La creencia de que el sujeto de la experiencia genera una conciencia espontánea de su posición histórica se desmorona fácilmente, pues es como si alguien dijera: &quot;yo conozco mexicanos que me platicaron cómo está la situación de su país&quot; pero esos mexicanos son votantes del panismo, y dentro de su concepción del mundo vivimos en un simpático oxímoron de gobierno comunista. Aunque también podemos hablar de un caso un tanto diferente, de una persona mexicana racializada pero que igualmente vota a la derecha y ve en Salinas Pliego una alternativa electoral. En ambos casos el ser mexicano (o racializado) significa poco, porque sus posturas reproducen el sentido común de la burguesía. Después de todo, es un hecho que la ideología dominante es la ideología de la clase en el poder.</p>
+        <p>Por lo tanto, debemos tener claro que sí la realidad se mostrara tal cual es, no sería necesaria la ciencia. Y he ahí la importancia de los intelectuales del proletariado inscritos en la filosofía de la praxis, que es un nivel superior al de la experiencia individual de la lógica fragmentaria en el posmodernismo.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== AJEDREZ ===== -->
+    <section id="ajedrez" class="seccion escrito">
+      <h2><span class="num">11</span> Ajedrez</h2>
+      <article>
+        <p>Ultimamente me he estado interesando mas por el ajedrez. De joven, nunca me gusto estudiar las aperturas; no le veia sentido a reducir el juego a un sistema predecible que ya tiene un conjunto de respuestas correctas e incorrectas. ¿donde esta la emocion en eso? El ajedrez tenia que ser un proceso organico y espontaneo; la respuesta de una sensibilidad irrepetible. Hoy, entiendo que la teoria en ajedrez se parece mucho a la teoria en ciencias sociales. No hay nunguna necesidad de estar redescubriendo una y otra vez lo que ya desarrollo alguien mas y ala hora de tomar decisiones, la persona que tiene mas herramientas teoricas suele tener la ventaja.</p>
+        <p>Tienes un estado de cosas que ya estudiastes y simplemente se trata de identificar patrones mas rapido que tu adversario: la teoria abre la posibilidad de la accion consiente. Improvisar o hacer la que salga de tu corazoncito nunca es buena idea. Para cada posicion, realmente hay un movimiento ideal y un millon de movimientos menos efectivos; tienes criterios que te permiten identificar si una posicion es objetivamente mas fuerte o mas debil. Nada de relativismos: estas ante un sistema total donde el valor de las piezas depende de su posicion en una estructura cambiante, pero no por ello deja de haber una respuesta correcta para cada momento. Nada de idealismos: las respuestas correctas en un momento no son ya las respuestas correctas en otro y el valor de cada elemento, su significada, depende el contexto. Cada pieza es una palabra en un sistema linguistico, un fenomeno en un momento de desarrollo y hay una diferencia enorme entre quien ve la totalidad del sistema y quien lo ve como una realidad fragmentada. De todas maneras, la teoria solo te da una comprension general de los procesos. Ya sobre el campo de batalla, necesitas adaptarte las variables son infinitas y la diferencia entre la victoria y la derrota depende del analisis concreto de la situacion concreta. Todavia soy un asqueroso principiante con un elo bajisimo; me dan mas palizas de las que quisiera aceptar. pero joder realmente es un juego hermoso.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== CLASISMO ===== -->
+    <section id="clasismo" class="seccion escrito">
+      <h2><span class="num">12</span> Clasismo</h2>
+      <article>
+        <p>Con el proceso de fascistización actual, el clasismo (completamente distinto a la conciencia de clase) se está convirtiendo en un criterio aceptable en el campo de las relaciones sexoafectivas. Se invita a las personas no a resistirse, sino a aceptar la lógica transaccional en sus relaciones: &quot;una relación es una inversión, puedes pedir, siempre y cuando estés pagando lo tuyo, lo que te corresponde&quot;. ¿Qué es lo que te corresponde? Bueno, ahí varía... puede ser dinero, seguridad, prestigio, sexo o cuidados, pero siempre se trata de un intercambio entre equivalentes. El amor como forma de empatía desinteresada deja paso a &quot;Nunca des nada a cambio de nada&quot;. Si uno le hace caso a esas voces, terminará pensando que la única razón por la que dos personas deciden compartir su libertad es porque obtienen algo, lo cual armoniza perfectamente con el sistema de creencias del sujeto formado para entregarse a la reproducción del orden capitalista.</p>
+        <p>Los movimientos antifeministas se aprovechan de este fenómeno para presentarlo como un  problema exlusivamente femenino, es decir, con el discurso de las mujeres interesadas; lo que podría explicarse desde el marxismo se explica desde la misoginia, mucho más accesible a la conciencia de las masas, mucho más conveniente a la reproducción de la sociedad de clases. Por su parte, en vez de reconocer el problema, el discurso de los aliados feministas se centra en deslegitimar el fenómeno y fingir que ese clasismo sencillamente no existe o es problema del incel: &quot;En una era en la que la mujer ya no es económicamente dependiente, es tu culpa no tener nada más que ofrecer. Te falta personalidad, madurez, inteligencia, etc. Luego entonces, no te quejes de que te vean como un cajero ambulante&quot;.</p>
+        <p>Pero, ¿es eso justo? ¿Los códigos dominantes que regulan las relaciones sexoafectivas en este momento de desarrollo del modo de producción realmente están diseñados para valorar cosas como la inteligencia o la personalidad? ¿Es únicamente culpa del individuo no tener &quot;nada más que ofrecer&quot; en una sociedad en la que el crecimiento personal, emocional, psicológico e intelectual está subordinado a las necesidades del capital? No parece posible afirmar algo así sin ignorar la evidencia.</p>
+        <p>En ese sentido, lo único que hace la respuesta del discurso progresista (tal como lo encontramos en el aliado quedabien, ese eterno oportunista que no se cansa de vomitar los lugares comunes que le caen del feminismo liberal) es legitimar el discurso antifeminista como el único que da cuenta de la experiencia cotidiana. Así, se produce un fenómeno análogo al que vemos cuando &quot;sólo la extrema derecha parece preocupada por la experiencia real del trabajador&quot; mientras que la izquierda está perdida en el reino del pajeo posestructuralista y posmoidentitario que &quot;no le importa más que a dos pelados universitarios&quot;.</p>
+        <p>La explicación incorrecta de la conciencia reaccionaria sobre un fenómeno real (el prejuicio clasista en las relaciones) se intenta combatir con la invisibilización del fenómeno en la conciencia progresista. El discurso de &quot;usted tiene la culpa por no tener personalidad&quot; no da cuenta del clasismo normalizado por el proceso de fascistización en el campo de las relaciones sexoafectivas. Al contrario, propone un mundo ideal que no existe en la vida real y no corresponde a los discursos y prácticas que se están normalizando en la actual ofensiva de la ideología burguesa. ¿Qué va a pensar el hombre de a pie? &quot;Pues serán incels antifeministas y lo que quieras, pero me están hablando de algo que puedo comprobar en mi experiencia cotidiana&quot;.</p>
+        <p>El aliado feminista, ajeno a las realidades del proceso de fascistización, se equivoca al fingir que el clasismo como criterio que regula las relaciones sexoafectivas sencillamente no existe (porque claro, desde su reduccionismo esencialista, una mujer no puede ser clasista, el sujeto revolucionario por excelencia no puede equivocarse nunca) y en su error, le deja el camino libre a los representantes de la ofensiva patriarcal en el proceso de fascistización. ¿Qué es peor, dar una respuesta incorrecta para un problema real o fingir que el problema no existe en primer lugar? Pero eso es lo que pasa cuando respondes a la altura de los sectores más atrasados y reaccionarios de la sociedad. Si tu enemigo a vencer son los machitos antifeministas y resentidos de la cuadra, no vas a elevar su conciencia, al contrario, ellos van a jalar tu discurso hacia abajo hasta obligarte a decir que el negro es blanco y el blanco es negro. Si le creemos al incel, todas las mujeres son unas interesadas. Si le creemos al aliado feminista, el clasismo no existe como criterio en las relaciones sexoafectivas ni está siendo normalizado por el proceso de fascistización. Usted escoja su ceguera ideológica, hoy hay para aventar para arriba.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== ROLES DE GENERO ===== -->
+    <section id="roles-de-genero" class="seccion escrito">
+      <h2><span class="num">13</span> Roles de genero</h2>
+      <article>
+        <p>Las cosas que las mujeres están diciendo de los hombres y las cosas que los hombres están diciendo de las mujeres son el tipo de cosas que me gustaría ver al proletariado decir de la burguesía y no creo que sea coincidencia que una cosa parezca sustituir a la otra. A medida que el capitalismo agudiza sus contradicciones, los roles de género tradicionales se vuelven insostenibles, no porque la gente se dé cuenta de que son una limitación arbitraria sobre la identidad diseñada para perpetuar un sistema de dominación como el patriarcado, sino porque sencillamente ya no existen las condiciones materiales capaces de engendrar el tipo de persona que puede responder a las exigencias de su modelo ideal y conservador de identidad sexogenérica.</p>
+        <p>Si uno se anima a seguir esta interpretación, los roles de género tradicionales estarían amenazados no por influencia de un progresismo que sólo existe en nuestras cabezas, sino por el desarollo natural de las contradicciones del mismo modo de producción. En otras palabras, el mismo capitalismo se habría encargado de hacer que resulte prácticamente imposible que hombres y mujeres cumplan con las exigencias de ser un hombre o una mujer tradicional. Las tendencias progresistas como el feminismo o el movimiento lgbtq+ son apenas justificaciones a posteriori de ese proceso, momentos en que la conciencia espontánea justifica algo que ya está ocurriendo y que era inevitable según sus propias reglas. No provocamos el cambio, simplemente racionalizamos procesos superestructurales que responden al desarrollo del mismo modo de producción.</p>
+        <p>Los sectores que hoy están defendiendo los roles de género característicos del patriarcado no estarían reaccionando ante su supuesta desestabilización progresista, sino simplemente a la desintegración de los códigos de diferenciación sexogenéricos que resultan del mismo desarrollo natural del capitalismo (lo cual coincide con nuestro concepto de neoliberalismo progresista). Sería irónico que hubiera algo de verdad en su paranoia reaccionaria, pero no como ellos creen. Es decir, sí, la familia tradicional está bajo ataque, pero es el mismo capitalismo el que te la está destruyendo. Ni el progresismo, ni el feminismo, ni su temido e inexistente marxismo cultural tuvieron nada que ver; no fuimos nosotros, sino el mismo capitalismo que tanto defienden el que está barriendo con sus preciosos roles de género tradicionales.</p>
+        <p>Si juntas la contradicción entre trabajo productivo y reproductivo (característica del capitalismo) con la tendencia de los salarios a caer por debajo del nivel mínimo necesario para mantener a una familia (también característica del capitalismo) lo que obtienes es una sociedad en la que cada vez son menos las mujeres que pueden ser simplemente &quot;amas de casa&quot; sin necesidad de trabajar y cada vez son menos los hombres que pueden cumplir el papel de &quot;padre de familia&quot;. La familia es la unidad de reproducción material e ideológica de la sociedad de clases, pero es perfectamente posible que el capitalismo haya agudizado sus contradicciones hasta el punto en que incluso esa unidad es insostenible. Para ponerlo en términos sencillos, la miseria en la que el capitalismo te ha sumergido es tanta que ya ni siquiera puede producir las identidades tradicionales que necesita para sobrevivir.</p>
+        <p>El patriarcado sostiene el capitalismo, pero el capitalismo ya ni siquiera puede sostener al patriarcado. Ante esta crisis del sistema, obviamente se desarrolla una tendencia reaccionaria que busca proteger y recuperar esos roles de género tradicionales y cuando no culpan al progresismo (como conviene a la burguesía), se convence a hombres y mujeres de culparse uno al otro (lo que curiosamente, también le conviene a la burguesía). ¿Y no es eso lo que estamos viendo? Los hombres culpan a las mujeres por no ser &quot;amas de casa tradicionales&quot; y &quot;buenas madres&quot;, mientras que las mujeres culpan a los hombres por no poder proveer, por no ser &quot;adultos funcionales&quot;. En vez de cuestionar la función de esos roles de género para la supervivencia del patriarcado capitalista, las personas  se empiezan a reclamar entre sí por no estar a su altura.</p>
+        <p>Ciertamente, sería tentador reclamar la responsabilidad por esa neurosis reaccionaria y decir que el feminismo ha tenido tantos avances que hasta ha logrado amenazar a la familia tradicional. Mira nada más, resulta que los progresistas tuvimos tanto éxito que hasta pusimos en crisis los roles de género tradicionales, ¿no? Sospecho que la verdad es más amarga. Por lo demás, esta interpretación coincide con la revisión a la teoría tradicional del proceso de fascistización dentro del marxismo: no es necesariamente un momento defensivo de la burguesía ante una revolución inminente, sino que también puede ser un momento ofensivo ante un proletariado debilitado.</p>
+        <p>Ciertamente, la defensa de los roles de género tradicionales es parte del proceso de fascistización, pero ese proceso se está activando no porque el capitalismo tenga ninguna necesidad de defenderse de una revolución inexistente, sino simplemente porque está reconfigurándose a sí mismo. El fascismo destruye la capacidad de organización del proletariado, pero es también una reestructuración rápida y violenta que garantiza la supervivencia de la sociedad de clases, una operación que el capitalismo hace sobre su propio cuerpo. Si esto es cierto, el proletariado ya ha sido derrotado y lo que estamos viendo, tanto en esta tendencia reaccionaria en torno a los roles de género como en otros síntomas del proceso de fascistización, ya sólo es a la burguesía peleándose con las consecuencias de su mismo sistema. Es verdad que nuestro enemigo de clase sigue tirando golpes, pero eso no quiere decir que estemos de pie.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== PERSONALIDAD ===== -->
+    <section id="personalidad" class="seccion escrito">
+      <h2><span class="num">14</span> Personalidad</h2>
+      <article>
+        <p>A la gente no le gusta que señales las suposiciones ideológicas que están detrás de sus opiniones, su carrera o su profesión, y esto es porque las personas necesitan pensar que sus vidas eran inevitables, que no había de otra: &quot;Estoy donde estoy porque así es la vida y así soy yo; si tuviera que vivir mil veces, habría tomado mil veces las mismas decisiones y habría llegado mil veces al mismo punto&quot;. Nosotros sabemos que no es así: toda afirmación pende de un hilo, todo discurso se levanta sobre una montaña de invisibilizaciones, de puntos ciegos, de contradicciones no resueltas. El azar y el contexto juegan un papel mucho mas importante en el desarrollo de nuestra personalidad y de nuestra vida de lo que quisiéramos creer.</p>
+        <p>La hostilidad al pensamiento crítico oculta un miedo a la desestabilización de la propia identidad: &quot;¿Cómo que yo no era inevitable? ¿Cómo que mi esencia no habría salido victoriosa a través de todas las determinaciones? No fue la ideología, no fue la máquina de producir subjetividades, así soy yo y así habría sido siempre&quot;. Ahí tenemos la clásica negación idealista de toda determinación externa, la idea de que las cosas son lo que son independientemente de las relaciones en las que se insertan. Si ves más allá de ese mecanismo de defensa, te das cuenta de que las personas más inflexibles se parecen menos a una roca que a un castillo de naipes.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== ROBOS INVENTADOS ===== -->
+    <section id="robos-inventados" class="seccion escrito">
+      <h2><span class="num">15</span> Robos inventados</h2>
+      <article>
+        <p>Tiene sentido que quien vive en una burbuja de privilegio en la que jamás ha visto ni sufrido una violencia patriarcal real tenga que sacar opresiones y despojos imaginarios de las piedras sólo para desarrollar un sentido de pertenencia al grupo. ¿Qué es más razonable, pensar que los hombres le roban su personalidad a las mujeres o que las personas buscan una pareja con intereses similares y desarrollan esos intereses juntos? Pero eso ya no te permite construir esta narrativa de &quot;los hombres nos roban todo, hasta la personalidad, porque la mujeres somos el único origen de todo lo bueno que existe en el universo&quot;.</p>
+        <p>Precisamente porque en el patriarcado capitalista los hombres viven robándole a las mujeres de mil maneras distintas y comprobables (trabajo, tiempo y poder, por ejemplo) es completamente innecesario inventar robos de personalidad imaginarios que no sólo no son científicamente comprobables, sino que contradicen lo que sabemos sobre el desarrollo de la personalidad en las sociedades humanas.</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+
+    <!-- ===== BENEFICIOS DE LEER ===== -->
+    <section id="beneficios-de-leer" class="seccion escrito">
+      <h2><span class="num">16</span> Beneficios de leer</h2>
+      <article>
+        <p>La gente subestima los beneficios de la lectura y la escritura para el pensamiento crítico, la capacidad de análisis y el simple razonamiento. Hay una relación entre los límites de tu lenguaje y la manera en que organizas el mundo, lo que puedes pensar, lo que identificas o no como una contradicción. Hay algo que le pasa a tu cerebro cuando te enfrentas a un texto, particularmente a uno difícil. Si le dedicas tiempo y paciencia, casi puedes sentir el momento en el que algo dentro de ti se quiebra, algo que no sé cómo más describir más que llamándolo un salto al sentido. La capacidad de expresarte y escribir bien son sólo dos beneficios menores de la lectura. Para mí, lo más valioso es esa manera en que te humaniza y te enseña a humanizar el mundo... quiero decir, a razonar a partir de signos, a volver inteligible la realidad.</p>
+        <p>Si la chaviza usa IA para todo, puede que superficialmente sea más productiva. Si es así, el capitalismo verá los beneficios. Pero tarde o temprano, van a darse cuenta de lo importantes que eran las palabras (la entrada al mundo de lo simbólico, el don del signo) para crear un mundo humano. Si alguna vez van a escuchar un consejo sin ponerme mil objeciones, que sea en esto: no se acostumbren a que la máquina piense por ustedes. Lo van a lamentar. Hay quien dice: &quot;Bueno, yo la uso sólo para investigación o para el trabajo que me piden urgente&quot;. Créanme, a largo plazo, es mejor hacerlo a la antigua: leyendo un perro mes para escribir un párrafo. Parece que estoy bromeando, pero no.</p>
+        <p>Al final, se trata de si vas a hacer lo que beneficia al capitalismo o lo que te beneficia a ti como ser humano. Leer o no leer, pensar o no pensar, todo eso tiene consecuencias para aquello que eres y para el tipo de sociedad que vas a construir. Es una cuestión de qué tipo de persona quieres ser, con qué herramientas vas a darle sentido al mundo. Joder, para mí incluso es una cuestión de dignidad. Si no lo haces, no sabes de lo que te pierdes.</p>
+        <p>De hecho, se me ocurre que quizá esa es la apuesta: hacer que se te olvide que hubo un tiempo en que las cosas se hacían de otra manera; rebajarte hasta un punto en el que ya ni siquiera puedes entender que hay algo que te falta. Lo que están haciendo es expulsarte del lenguaje. No es ninguna sorpresa que el capitalismo ignore que eso tendrá consecuencias. Pero ya te digo yo: en algún momento, les van a estallar en la cara</p>
+      </article>
+      <a href="#inicio" class="btn-volver">↑ Volver al inicio</a>
+    </section>
+  </article>
+
+  <footer class="pie">
+    <p>Prepárate para más contenido.</p>
+    <p class="enlaces-footer">
+      <a href="https://pedroriver.github.io/mi-primera-pagina-web/" target="_blank" rel="noopener">Mi primera página web</a>
+      <a href="https://pedroriver.github.io/marxismo1/" target="_blank" rel="noopener">Principios de marxismo</a>
+    </p>
+    <p>&copy; <span id="anio"></span> Fernando Narváez. Todos los textos son de mi autoría.</p>
+  </footer>
+</main>
+
+<button type="button" id="volverArriba" title="Volver arriba" aria-label="Volver arriba" hidden>↑</button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
